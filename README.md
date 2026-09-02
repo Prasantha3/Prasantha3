@@ -1,5 +1,5 @@
 # Hi 👋, I'm Prasantha  
-🎓 Computer Science Student @ NSBM   
+🎓 Computer Science Undergraduate @ NSBM   
 💻 Flutter Developer | Firebase | UI/UX   
 🚀 Passionate about building modern mobile apps    
 ## 🛠️ Tech Stack - Flutter - Firebase - Dart - Git & GitHub  
